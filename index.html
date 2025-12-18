@@ -1,0 +1,223 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>NSHS</title>
+<link rel="shortcut icon" href="yellow.png">
+
+    <!-- Bootstrap -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+
+    <style>
+        :root {
+            --accent: #FFDBB6;
+            --light: #FFF2EF;
+            --main: #5D688A;
+        }
+
+        body {
+            background-image: url("MG.jpg");
+            background-size: cover;
+            background-position: center;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            color: white;
+        }
+
+        /* NAVBAR */
+        .navbar {
+            background-color: rgba(93, 104, 138, 0.9);
+            box-shadow: 0 4px 10px rgba(0,0,0,0.3);
+        }
+
+        .navbar-brand,
+        .nav-link {
+            color: white !important;
+            font-weight: bold;
+        }
+
+        .nav-link:hover {
+            color: var(--accent) !important;
+        }
+
+        /* HERO */
+        .hero-section {
+            background: rgba(93, 104, 138, 0.85);
+            padding: 100px 20px;
+            text-align: center;
+            margin-bottom: 50px;
+        }
+
+        .hero-title {
+            color: var(--accent);
+            font-size: 3rem;
+            font-weight: bold;
+        }
+
+        .hero-subtitle {
+            color: var(--light);
+            font-size: 1.3rem;
+        }
+
+        /* SECTIONS */
+        .section-box {
+            background-color: rgba(93, 104, 138, 0.85);
+            padding: 30px;
+            border-radius: 12px;
+            margin-bottom: 40px;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.3);
+        }
+
+        .section-title {
+            color: var(--accent);
+            font-weight: bold;
+            text-align: center;
+            margin-bottom: 25px;
+        }
+
+        /* CARDS */
+        .card {
+            background-color: #ffffff;
+            border-radius: 12px;
+            border: none;
+            color: #333;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.2);
+            transition: transform 0.3s;
+        }
+
+        .card:hover {
+            transform: translateY(-8px);
+        }
+
+        .card-title {
+            color: var(--main);
+            font-weight: bold;
+        }
+
+        .btn-card {
+            background-color: var(--main);
+            color: white;
+            font-weight: bold;
+            border: none;
+        }
+
+        .btn-card:hover {
+            background-color: var(--accent);
+            color: #000;
+        }
+
+        /* FOOTER */
+        .footer {
+            background-color: rgba(93, 104, 138, 0.95);
+            padding: 30px 0;
+            margin-top: 50px;
+            box-shadow: 0 -4px 10px rgba(0,0,0,0.3);
+        }
+
+        .footer-title {
+            color: var(--accent);
+            font-weight: bold;
+        }
+
+        .footer-link {
+            color: var(--light);
+            text-decoration: none;
+        }
+
+        .footer-link:hover {
+            color: var(--accent);
+        }
+    </style>
+</head>
+
+<body>
+
+<!-- NAVBAR -->
+<nav class="navbar navbar-expand-lg">
+    <div class="container">
+        <a class="navbar-brand" href="#">North Shore High</a>
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+            <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="navbarNav">
+            <ul class="navbar-nav ms-auto">
+                <li class="nav-item"><a class="nav-link active" href="index.html">Home</a></li>
+                <li class="nav-item"><a class="nav-link" href="grade_calculator.html">Grade Calculator</a></li>
+                <li class="nav-item"><a class="nav-link" href="clubs.html">Clubs</a></li>
+            </ul>
+        </div>
+    </div>
+</nav>
+
+<!-- HERO -->
+<section class="hero-section">
+    <h1 class="hero-title">Welcome to North Shore High</h1>
+    <p class="hero-subtitle">since 2004</p>
+</section>
+
+<!-- ABOUT -->
+<div class="container section-box">
+    <h2 class="section-title">About Our School</h2>
+    <div class="row align-items-center">
+        <div class="col-md-6">
+            <p>
+                North Shore High is academic in creativity and excellence.
+                Our faculty and facilities provide an environment where learnes can flourish.
+            </p>
+            <a href="#" class="btn btn-card">Read More</a>
+        </div>
+        <div class="col-md-6">
+            <img src="inside.jpg" class="img-fluid rounded">
+        </div>
+    </div>
+</div>
+
+<!-- PROGRAMS -->
+<div class="container section-box">
+    <h2 class="section-title">Our Programs</h2>
+    <div class="row">
+        <div class="col-md-4">
+            <div class="card">
+                <img src="https://images.unsplash.com/photo-1532094349884-543bc11b234d" class="card-img-top">
+                <div class="card-body">
+                    <h5 class="card-title">STEM Program</h5>
+                    <p class="card-text">Hands-on science and technology education.</p>
+                    <a href="#" class="btn btn-card">Learn More</a>
+                </div>
+            </div>
+        </div>
+
+        <div class="col-md-4">
+            <div class="card">
+                <img src="https://images.unsplash.com/photo-1541178735493-479c1a27ed24" class="card-img-top">
+                <div class="card-body">
+                    <h5 class="card-title">Arts Program</h5>
+                    <p class="card-text">Music, theater, and visual arts excellence.</p>
+                    <a href="#" class="btn btn-card">Learn More</a>
+                </div>
+            </div>
+        </div>
+
+        <div class="col-md-4">
+            <div class="card">
+                <img src="https://images.unsplash.com/photo-1542744173-8e7e53415bb0" class="card-img-top">
+                <div class="card-body">
+                    <h5 class="card-title">Sports Program</h5>
+                    <p class="card-text">Athletics, teamwork, and leadership.</p>
+                    <a href="#" class="btn btn-card">Learn More</a>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+
+<!-- FOOTER -->
+<footer class="footer">
+    <div class="container text-center">
+        <p>© 2025 North Shore High | All Rights Reserved</p>
+    </div>
+</footer>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
